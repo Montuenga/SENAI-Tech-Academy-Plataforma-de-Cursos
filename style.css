@@ -1,0 +1,292 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f7fc;
+    color: #333;
+    transition: 0.4s;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background: linear-gradient(90deg, #0f172a, #1e293b) !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.navbar-brand{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-link{
+    color: white !important;
+    margin-left: 15px;
+    transition: .3s;
+}
+
+.nav-link:hover{
+    color: #38bdf8 !important;
+}
+
+/* BANNER */
+
+.banner{
+    min-height: 85vh;
+    background:
+    linear-gradient(rgba(15,23,42,.8),
+    rgba(88,28,135,.8)),
+    url("img/banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 40px;
+}
+
+.banner h1{
+    font-size: 4rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.banner p{
+    font-size: 1.3rem;
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+.banner .btn{
+    padding: 12px 35px;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+/* TITULOS */
+
+h2{
+    font-weight: bold;
+    color: #1e293b;
+    margin-bottom: 30px;
+}
+
+/* CARDS */
+
+.card{
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    transition: .4s;
+}
+
+.card:hover{
+    transform: translateY(-12px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.card img{
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-body{
+    padding: 25px;
+}
+
+.card h5{
+    font-weight: bold;
+    color: #0f172a;
+}
+
+.card p{
+    color: #555;
+}
+
+.card .btn{
+    width: 100%;
+    border-radius: 25px;
+}
+
+/* BOTÕES */
+
+#toggleConteudo,
+#modoEscuro{
+    margin: 10px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+/* CONTEÚDO EXTRA */
+
+.alert{
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+/* FORMULÁRIO */
+
+form{
+    max-width: 700px;
+    margin: auto;
+}
+
+.form-control{
+    border-radius: 12px;
+    padding: 12px;
+}
+
+textarea{
+    resize: none;
+}
+
+/* FOOTER */
+
+footer{
+    background: #0f172a;
+    color: white;
+    font-size: 1rem;
+}
+
+/* MODO ESCURO */
+
+.dark-mode{
+    background: #0f172a;
+    color: white;
+}
+
+.dark-mode h2{
+    color: white;
+}
+
+.dark-mode .card{
+    background: #1e293b;
+    color: white;
+}
+
+.dark-mode .card h5{
+    color: white;
+}
+
+.dark-mode .card p{
+    color: #d1d5db;
+}
+
+.dark-mode .navbar{
+    background: #020617 !important;
+}
+
+.dark-mode footer{
+    background: #020617;
+}
+
+.dark-mode .form-control{
+    background: #334155;
+    color: white;
+    border: none;
+}
+
+.dark-mode .form-control::placeholder{
+    color: #cbd5e1;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width:768px){
+
+    .banner{
+        min-height: 70vh;
+        padding: 20px;
+        background:
+        linear-gradient(rgba(124,58,237,.9),
+        rgba(37,99,235,.9));
+    }
+
+    .banner h1{
+        font-size: 2.2rem;
+    }
+
+    .banner p{
+        font-size: 1rem;
+    }
+
+    .container{
+        text-align: center;
+    }
+
+    .card{
+        margin-bottom: 15px;
+    }
+}
+
+/* SEÇÃO PROFESSORES */
+
+#professores{
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 60px 40px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+#professores h2{
+    color: black;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+#professores p{
+    max-width: 900px;
+    margin: 0 auto;
+    color: #555;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* Efeito ao passar o mouse */
+
+#professores:hover{
+    transform: translateY(-5px);
+    transition: 0.4s;
+}
+
+/* Responsividade */
+
+@media (max-width: 768px){
+
+    #professores{
+        padding: 40px 20px;
+    }
+
+    #professores h2{
+        font-size: 2rem;
+    }
+
+    #professores p{
+        font-size: 1rem;
+    }
+}
